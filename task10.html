@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"Read More" section</title>
+    <style>
+        .read-more::after {
+            content: "";
+            opacity: 0;
+            transition: opacity 0.3s ease;
+
+        }
+        .read-more:hover::after {
+            content: " hello SWPA";
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Create a "Read More" section where an arrow or 
+     text appears using ::after only on hover. -->
+    <p class="read-more">Read more</p>
+</body>
+</html>

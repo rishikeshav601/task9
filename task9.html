@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple bouncing ball animation </title>
+    <style>
+        .ball {
+            width: 50px;
+            height: 50px;
+            background-color: blueviolet;
+            border-radius: 50%;
+            position: relative;
+            animation: bounce 0.5s infinite alternate-reverse ease;
+        }
+
+        @keyframes bounce {
+            from {
+                top: 0;
+            }
+            to {
+                top: 100px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Make a simple bouncing ball animation 
+     using @keyframes with top or transform properties. -->
+    <div class="ball"></div>
+</body>
+
+</html>
